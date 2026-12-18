@@ -26,4 +26,21 @@ Here are the libraries that we are going to use for the project:
 (I) ***Setting up the Environment!***
 Download the Arduino IDE from its official website and install it on your computer, install the necessary libraries for the project that are mentioned above and set up the IDE
 
+NOW LET'S GET TO THE MAIN TOPIC: WHERE TO MAKE A GIF COMPATIBLE FOR THE DISPLAY? FOR ME, I USED THE TOOL EZGIF 
+LINK I GAVE HERE
+1. https://ezgif.com/gif-to-bitmap
+Go to this site and drop your GIF there, ahh, and if possible, kindly choose pixel art as they give a sharper look than those normal art GIFs
+ SO AFTER YOU DROP YOUR GIF THERE, SELECT THE OPTION THAT IS
+<img width="880" height="296" alt="image" src="https://github.com/user-attachments/assets/3e980178-a2a7-4bd7-b4e8-d22af01ffbdd" />
+SELECT THE OPTION **Convert** AND CHANGE IT TO ARDUINO BITMAP ( IF NOT SHOWN, THEN LEAVE IT AS IT IS )
 
+EDIT THE DISPLAY RESOLUTION TO *ILI9342 320X240* 
+NOW CHANGE THE COLOR MODE SHOWN HERE <img width="422" height="269" alt="image" src="https://github.com/user-attachments/assets/0208bad9-0592-4dc7-baca-c57bfaba079d" />
+TO *COLOR 16-bit RGB565*
+
+ALL RIGHT, HERE WE GO, THEN CLICK TO CONVERT TO BITMAP AND LET IT PROCESS. ONCE IT'S DONE GENERATING, DOWNLOAD IT FROM THERE AND BAM, YOU'RE DONE
+MAKE SURE YOU CHANGE THE NAME OF THE VARIBALE/ ARRAY NAME SPECIFIED  HERE; CHANGE IT AS YOU LIKE
+<img width="397" height="121" alt="image" src="https://github.com/user-attachments/assets/59b152c4-2556-46a2-8123-2c6c50fba71b" />
+
+NOW HERE SELECT THE NUMBER OF FRAMES YOU WANT TO PLAY. HERE I WOULD SUGGEST CHOOSING 10 FRAMES OR FEWER TO DISPLAY. ONCE IT WORKS FULLY, YOU CAN EXPERIMENT WITH LARGER FRAME RATES
+<img width="395" height="351" alt="image" src="https://github.com/user-attachments/assets/13cd3924-dce0-40f2-ae78-11a94ea23f74" />
